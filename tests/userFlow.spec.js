@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import {UserApi} from '../api/UserApi.js';
+import {UserApi} from '../api/userApi.js';
  
   test('Create, Get and Update User', async ({ request }) => {
 
